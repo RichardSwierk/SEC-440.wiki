@@ -32,4 +32,23 @@
 `richard.swierk@vyos2-richard# set high-availability vrrp group langroup18 virtual-address 10.0.5.1/24`                        
                      
 `richard.swierk@vyos2-richard# commit`                    
-`richard.swierk@vyos2-richard# save`    
+`richard.swierk@vyos2-richard# save`                        
+                          
+## web01 Configure                                 
+  
+`richard.swierk@web01-richard:~$ sudo nmtui`                                   
+ip=10.0.5.100                                          
+gateway=10.0.5.1                           
+`richard.swierk@web01-richard:~$ sudo yum install httpd`                         
+`richard.swierk@web01-richard:~$ sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm`                           
+`richard.swierk@web01-richard:~$ sudo yum install google-authenticator`                        
+`richard.swierk@web01-richard:~$ google-authenticator`                             
+`richard.swierk@web01-richard:~$ sudo echo "auth required pam_google_authenticator.so nullok" >> /etc/pam.d/sshd`                        
+`richard.swierk@web01-richard:~$ sudo nano /etc/ssh/sshd_config`                         
+. . .                                                
+# Change to no to disable s/key passwords                    
+ChallengeResponseAuthentication yes                  
+#ChallengeResponseAuthentication no                               
+. . .                                   
+
+
