@@ -1,4 +1,4 @@
-## vyos1
+## vyos1 configure
 `richard.swierk@vyos1-richard:~$ config`                            
 `richard.swierk@vyos1-richard# set system host-name vyos1-richard`                         
 `richard.swierk@vyos1-richard# set interfaces ethernet eth0 description 'WAN'`                        
