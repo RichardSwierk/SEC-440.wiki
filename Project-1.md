@@ -40,15 +40,6 @@
 ip=10.0.5.100                                          
 gateway=10.0.5.1                           
 `richard.swierk@web01-richard:~$ sudo yum install httpd`                         
-`richard.swierk@web01-richard:~$ sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm`                           
-`richard.swierk@web01-richard:~$ sudo yum install google-authenticator`                        
-`richard.swierk@web01-richard:~$ google-authenticator`                             
-`richard.swierk@web01-richard:~$ sudo echo "auth required pam_google_authenticator.so nullok" >> /etc/pam.d/sshd`                        
-`richard.swierk@web01-richard:~$ sudo nano /etc/ssh/sshd_config`                         
-. . .                                                
-# Change to no to disable s/key passwords                    
-ChallengeResponseAuthentication yes                  
-#ChallengeResponseAuthentication no                               
-. . .                                   
-
+`richard.swierk@web01-richard:~$ sudo echo "PermitRootLogin no" >> /etc/ssh/sshd_config`
+                       
 
