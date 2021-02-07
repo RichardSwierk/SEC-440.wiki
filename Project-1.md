@@ -83,4 +83,6 @@ gateway=10.0.5.1
 `richard.swierk@web01-richard:~$ sudo systemctl httpd start`                 
 `richard.swierk@web01-richard:~$ sudo systemctl sshd start`                          
                        
-
+## Reflection
+* Had to remember how to use vyos
+* Needed help to be able to connect to the internet (needed gatway setup on vyos)
