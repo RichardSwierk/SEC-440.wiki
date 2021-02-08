@@ -24,6 +24,10 @@
 `richard.swierk@vyos1-richard# set nat destination rule 20 protocol tcp`                   
 `richard.swierk@vyos1-richard# set nat destination rule 20 translation address 10.0.5.100`                          
 `richard.swierk@vyos1-richard# set nat destination rule 20 translation port 80`                     
+`richard.swierk@vyos1-richard# set nat destination rule 30 destination port 22,80`                                       
+`richard.swierk@vyos1-richard# set nat destination rule 30 inbound-interface eth0`                       
+`richard.swierk@vyos1-richard# set nat destination rule 30 protocol tcp`                                
+`richard.swierk@vyos1-richard# set nat destination rule 30 translation address 10.0.5.100`                                                    
 `richard.swierk@vyos1-richard# set nat source rule 1 outbound-interface eth1`                     
 `richard.swierk@vyos1-richard# set nat source rule 1 source address 10.0.5.0/24`                     
 `richard.swierk@vyos1-richard# set nat source rule 1 translation masquerade`                         
@@ -31,6 +35,9 @@
 `richard.swierk@vyos1-richard# set nat source rule 10 outbound-interface eth0`                          
 `richard.swierk@vyos1-richard# set nat source rule 10 source address 10.0.5.6`                           
 `richard.swierk@vyos1-richard# set nat source rule 10 translation address masquerade`                          
+`richard.swierk@vyos1-richard# set nat source rule 20 outbound-interface eth1`                         
+`richard.swierk@vyos1-richard# set nat source rule 20 source address 10.0.17.0/24`                                      
+`richard.swierk@vyos1-richard# set nat source rule 20 translation address masquerade`                                      
 `richard.swierk@vyos1-richard# commit`                    
 `richard.swierk@vyos1-richard# save`       
 
@@ -60,6 +67,10 @@
 `richard.swierk@vyos2-richard# set nat destination rule 20 protocol tcp`                   
 `richard.swierk@vyos2-richard# set nat destination rule 20 translation address 10.0.5.100`                          
 `richard.swierk@vyos2-richard# set nat destination rule 20 translation port 80`                     
+`richard.swierk@vyos2-richard# set nat destination rule 30 destination port 22,80`                                       
+`richard.swierk@vyos2-richard# set nat destination rule 30 inbound-interface eth0`                       
+`richard.swierk@vyos2-richard# set nat destination rule 30 protocol tcp`                                
+`richard.swierk@vyos2-richard# set nat destination rule 30 translation address 10.0.5.100`                   
 `richard.swierk@vyos2-richard# set nat source rule 1 outbound-interface eth1`                     
 `richard.swierk@vyos2-richard# set nat source rule 1 source address 10.0.5.0/24`                     
 `richard.swierk@vyos2-richard# set nat source rule 1 translation masquerade`                         
@@ -67,6 +78,9 @@
 `richard.swierk@vyos2-richard# set nat source rule 10 outbound-interface eth0`                          
 `richard.swierk@vyos2-richard# set nat source rule 10 source address 10.0.5.6`                           
 `richard.swierk@vyos2-richard# set nat source rule 10 translation address masquerade`                                               
+`richard.swierk@vyos2-richard# set nat source rule 20 outbound-interface eth1`                         
+`richard.swierk@vyos2-richard# set nat source rule 20 source address 10.0.17.0/24`                                      
+`richard.swierk@vyos2-richard# set nat source rule 20 translation address masquerade`                                
 `richard.swierk@vyos2-richard# commit`                    
 `richard.swierk@vyos2-richard# save`                        
                           
