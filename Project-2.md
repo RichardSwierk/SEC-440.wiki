@@ -15,20 +15,11 @@ gateway=10.0.5.1
 `richard.swierk@web02-richard:~$ sudo systemctl sshd start`                                 
 
 ## vyos01 setup
-
-`richard.swierk@vyos1-richard# set nat destination rule 30 destination port 22,80`                                       
-`richard.swierk@vyos1-richard# set nat destination rule 30 inbound-interface eth0`                       
-`richard.swierk@vyos1-richard# set nat destination rule 30 protocol tcp`                                
-`richard.swierk@vyos1-richard# set nat destination rule 30 translation address 10.0.5.101`    
-`richard.swierk@vyos1-richard# commit`                    
-`richard.swierk@vyos1-richard# save`                                    
-
+                                
 ## vyos02 setup
 
+                               
+## ha1 setup
 
-`richard.swierk@vyos2-richard# set nat destination rule 30 destination port 22,80`                                       
-`richard.swierk@vyos2-richard# set nat destination rule 30 inbound-interface eth0`                       
-`richard.swierk@vyos2-richard# set nat destination rule 30 protocol tcp`                                
-`richard.swierk@vyos2-richard# set nat destination rule 30 translation address 10.0.5.101`    
-`richard.swierk@vyos2-richard# commit`                    
-`richard.swierk@vyos2-richard# save`                                    
+`sudo nano /etc/netplan/99_config.yaml`                  
+`sudo netplan apply`                                
