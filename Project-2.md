@@ -16,8 +16,19 @@ gateway=10.0.5.1
 
 ## vyos01 setup
                                 
+`set interfaces ethernet eth2 description 'OPT'`                             
+`set interfaces ethernet eth2 address 10.0.6.2/24`                             
+`set high-availability vrrp group optgroup18 vrid 20`                                         
+`set high-availability vrrp group optgroup18 interface eth2`                                             
+`set high-availability vrrp group optgroup18 virtual-address 10.0.6.1/24`                                
+
 ## vyos02 setup
 
+`set interfaces ethernet eth2 description 'OPT'`                             
+`set interfaces ethernet eth2 address 10.0.6.3/24`                             
+`set high-availability vrrp group optgroup18 vrid 20`                                         
+`set high-availability vrrp group optgroup18 interface eth2`                                             
+`set high-availability vrrp group optgroup18 virtual-address 10.0.6.1/24`                                
                                
 ## ha1 setup
 
