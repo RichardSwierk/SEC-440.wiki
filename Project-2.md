@@ -2,7 +2,10 @@
 
 `[root@localhost ~]# useradd richard.swierk`                                
 `[root@localhost ~]# passwd richard.swierk`                           
-`[root@localhost ~]# usermod -G wheel richard.swierk`                                       
+`[root@localhost ~]# usermod -G wheel richard.swierk`    
+`richard.swierk@web02-richard:~$ sudo nmtui`                                   
+ip=10.0.5.101                                          
+gateway=10.0.5.1                                    
 `richard.swierk@web02-richard:~$ sudo echo "PermitRootLogin no" >> /etc/ssh/sshd_config`                  
 `richard.swierk@web02-richard:~$ sudo firewall-cmd --permanent --add-servoce=ssh`                 
 `richard.swierk@web02-richard:~$ sudo firewall-cmd --permanent --add-service=http`                    
