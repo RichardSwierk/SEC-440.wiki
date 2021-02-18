@@ -1,3 +1,5 @@
+## [Video Demo](https://drive.google.com/file/d/1762SbPc9WfNQkUEis8JJFqbFQHWs7el2/view?usp=sharing)
+
 ## web02 setup
 
 `[root@localhost ~]# useradd richard.swierk`                                
