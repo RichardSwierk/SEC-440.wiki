@@ -73,8 +73,8 @@ frontend www
                     
 backend webapps                                
         balance roundrobin                                 
-        server web01-isaac 10.0.5.100:80 check                                
-        server web02-isaac 10.0.5.101:80 check                                   
+        server web01-richard 10.0.5.100:80 check                                
+        server web02-richard 10.0.5.101:80 check                                   
 
 `sudo nano /etc/keepalived/keepalived.conf`                                    
 vrrp_instance VI_1 {                                  
@@ -105,8 +105,8 @@ frontend www
                     
 backend webapps                                
         balance roundrobin                                 
-        server web01-isaac 10.0.5.100:80 check                                
-        server web02-isaac 10.0.5.101:80 check                                   
+        server web01-richard 10.0.5.100:80 check                                
+        server web02-richard 10.0.5.101:80 check                                   
 
 `sudo nano /etc/keepalived/keepalived.conf`                                    
 vrrp_instance VI_1 {                                  
