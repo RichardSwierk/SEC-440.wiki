@@ -98,4 +98,11 @@ binlog_do_db = newdatabase
 `sudo mysql -u root -p`                    
 `CHANGE MASTER TO MASTER_HOST='10.0.5.110',MASTER_USER='slave_user', MASTER_PASSWORD='password', MASTER_LOG_FILE='mysql-bin.000001', MASTER_LOG_POS=156;`                    
 `START SLAVE;`                                   
-`EXIT;`                 
+`EXIT;`          
+
+
+## Reflection
+1. Problem I had was setting up the redundacy with the virtual ip. For some reason it was not working and then I am not sure why it started to work. Next time I might try to use a different software then keepalived for the virtual ip address
+
+
+2. I could not get the master and slave database to work. The slave would not get new data from the Master. I could try to user mariadb instead of just using mysql 
